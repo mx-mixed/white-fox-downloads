@@ -23,6 +23,13 @@ body { margin: 0; }
   border-bottom: 1px solid #3d3b57;
 }
 
+.masthead-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: .5rem 1rem;
+}
+
 .masthead a, .github { color: #ddd8ff; }
 
 .brand { display: flex; align-items: center; gap: .65rem; font-weight: 700; }
